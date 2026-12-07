@@ -1,3 +1,4 @@
+"""Entry program: writes the entry text to /output/entry.txt."""
 TEXT = 'Worst case, we roll back — and rollback is just a deploy that already knows the way home.'
 
 
