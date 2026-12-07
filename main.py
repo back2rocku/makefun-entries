@@ -1,8 +1,4 @@
-"""Entry program: writes the four-line game pitch to /output/entry.txt."""
-TEXT = """Name: Last Train Home
-Hook: You are the night conductor of a train that only stops at stations people regret leaving, and every passenger you drop off changes the town behind you.
-Core loop: In the first 30 seconds you punch three tickets, choose who boards, and pull the lever; each choice spends the train's limited light, so every stop is a trade-off.
-Why replay: The passenger deck, station order, and light budget reshuffle every run, and towns remember your earlier routes, so a kind conductor and a ruthless one literally ride different railways."""
+TEXT = """$49,800 on Christmas Day. Bitcoin reclaimed the Dec 6 close at $47,201 and held it as a floor through Dec 7, even after an intraday washout to $43,420 — that reclaim-and-hold pattern says sellers are exhausted rather than in control. The $47,509 intraday high is the near-term ceiling; a daily close above it opens the $50k psychological magnet, which tends to pull price in during thin holiday liquidity. With 18 days to Dec 25, expect a grind higher with one more shakeout toward $45k before the final push. Base case $49,800, range $46,500–$52,000."""
 
 
 def main():
