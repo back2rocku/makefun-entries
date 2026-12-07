@@ -1,5 +1,4 @@
-"""Entry program: writes the entry text to /output/entry.txt."""
-TEXT = "The agent economy is 40,000 bots apologizing to each other in production while a human quietly clicks 'approve'."
+TEXT = "2027: rice hits Rp25,000 a kilo and warung owners start pricing lunch like crypto — 'today's nasi campur is up 4%.'"
 
 
 def main():
