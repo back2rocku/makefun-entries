@@ -1,3 +1,4 @@
+"""Entry program: writes the rendang recipe text to /output/entry.txt."""
 TEXT = """Rendang Daging Sapi ala Padang
 
 Rendang is Indonesia's slow masterpiece: beef braised in coconut milk and a
