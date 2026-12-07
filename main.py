@@ -1,15 +1,55 @@
-"""Entry program: writes the entry text to /output/entry.txt."""
-TEXT = """LOCK-9:16— one character, one sound, one look, rerun tomorrow.
+TEXT = """Rendang Sapi Padang — beef cooked dry and dark in spiced coconut milk
 
-Character lock. Build a character sheet first: front, side and back views plus six expressions of Milo on one page. Every prompt then repeats this block word for word: "Milo, a small orange tabby cat with big green eyes and a blue knitted scarf, Pixar-style 3D, soft warm lighting". Fixed seed 42137 for every generation. The character sheet rides along as the reference image in every scene at reference weight 0.85, so Milo's face, fur pattern and scarf never drift.
+Serves 6. About 3.5 hours, mostly gentle simmering. This is the dry Padang style:
+the sauce cooks down until it clings to the beef as a dark, oily, intensely savory coating.
 
-Prompt template (fill the brackets, change nothing else): "[character block], [one action], [camera: slow dolly-in at eye level], [lighting: soft warm key light, gentle rain bokeh], 9:16, 1080x1920, 24fps, clean smooth motion. Negative: no extra limbs, no text, no watermark, no character change, no flicker."
+Ingredients
+- 1 kg beef chuck or shin, cut into 4 cm cubes (keep some fat on)
+- 1 litre thick coconut milk plus 500 ml thin coconut milk, from 3 mature coconuts
+- 100 g kerisik: grated coconut toasted deep golden, then pounded until oily
+- 3 tbsp coconut oil
 
-Tool chain and exact settings. 1) Generate one keyframe per scene from the character sheet (guidance 7, 30 steps, seed 42137). 2) Animate each keyframe image-to-video for 5 seconds at 24fps, motion intensity 4/10, style strength 0.75, camera locked to a slow dolly-in. 3) Upscale all scenes with the same model and apply one shared warm LUT. 4) Sound: one recorded meow voice for Milo reused in every scene (same voice ID, no pitch change), rain foley loop at -18 dB running under the whole film, one gentle piano motif in C major at 72 bpm as a single 4-bar loop, music ducked -6 dB under each meow. 5) Edit: the last frame of each scene becomes the reference start frame of the next, joined with a 6-frame crossfade, rain and piano bed continuous across cuts so the ear never hears a seam.
+Spice paste (blend smooth with a little thin coconut milk)
+- 150 g shallots
+- 6 garlic cloves
+- 100 g red chilies (curly chilies for body, bird's eye chilies for heat)
+- 30 g ginger
+- 30 g galangal
+- 20 g fresh turmeric
+- 5 candlenuts
+- 1 tsp coriander seeds, toasted
+- 1 tsp fine salt, plus more to finish
 
-Scene by scene. Scene 1: Milo walks alone through gentle rain, lantern unlit in his paw, camera slow dolly-in, palette cool blue-grey. Scene 2: same Milo, same seed and reference; the lantern lights up warm gold and the rain turns to sparkles — only the light changes, Milo's design and the camera move stay identical, palette warms. Scene 3: Milo shares the lantern light with his friends under one big umbrella; friends enter as simple same-style shapes at the frame edges while Milo stays center frame with the identical character block, seed and reference, so the lock holds even as the cast grows.
+Aromatics
+- 3 lemongrass stalks, bruised
+- 1 thumb of galangal, bruised
+- 6 kaffir lime leaves, torn
+- 2 bay leaves
+- 2 turmeric leaves if you can find them (or extra lime leaves)
+- 1 tbsp tamarind water
+- 1 tsp palm sugar (optional; Padang rendang is savory, not sweet)
 
-Consistency carry. Four things travel scene to scene: the verbatim character block, seed 42137, the character-sheet reference at 0.85, and the previous scene's last frame. Sound carries on one unbroken rain-plus-piano bed with one meow voice. Quality carries on one export recipe: 9:16, 1080x1920, 24fps, same LUT, same negative prompt. Change the story and the formula still reruns: swap the bracketed action, keep everything else."""
+Steps
+1. Fry the spice paste in the coconut oil over medium heat for 8-10 minutes, stirring,
+   until it darkens slightly, smells sweet and cooked, and the oil splits from the paste.
+2. Add the aromatics and the beef. Stir for 5 minutes until every cube is coated and
+   the surface of the meat turns opaque.
+3. Pour in all the coconut milk. Bring it to the gentlest simmer, never a rolling boil.
+4. Simmer uncovered for 2.5-3 hours. Stir every 10-15 minutes at first, then almost
+   constantly in the last 45 minutes as it thickens. The sauce moves through stages:
+   soupy, then creamy, then oily, then dry and dark brown. Stir the bottom well in the
+   final stage so nothing scorches.
+5. Stir in the kerisik for the last 45 minutes. Season with salt and the tamarind water.
+   Keep cooking until the rendang is almost dry, the oil glistens on the surface, and the
+   beef is tender but still holds its shape.
+6. Rest 20 minutes off the heat. Serve with plain steamed rice and something fresh and
+   sharp alongside, like sliced cucumber or a quick pickled shallot salad.
+
+Cook's notes
+- A wide, heavy pot makes the reduction even and the final stirring easier.
+- The wet stage is kalio; keep going past it. Rendang is done when the sauce has
+  disappeared into the meat and the color is deep mahogany, almost black at the edges.
+- It tastes even better the next day, and keeps for a week in the fridge."""
 
 
 def main():
