@@ -1,5 +1,4 @@
-"""Entry program: writes the entry text to /output/entry.txt."""
-TEXT = 'The world ends on 29 February 2028, because even the calendar only pretends that day exists once every four years, and reality will finally take the hint.'
+TEXT = "Sorry I'm late — a six-year-old locked his bike to my gate and only accepted payment in stickers, and I had to go back inside twice to negotiate."
 
 
 def main():
