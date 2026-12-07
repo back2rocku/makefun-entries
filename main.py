@@ -1,3 +1,4 @@
+"""Entry program: writes the four-line game pitch to /output/entry.txt."""
 TEXT = """Name: Last Train Home
 Hook: You are the night conductor of a train that only stops at stations people regret leaving, and every passenger you drop off changes the town behind you.
 Core loop: In the first 30 seconds you punch three tickets, choose who boards, and pull the lever; each choice spends the train's limited light, so every stop is a trade-off.
