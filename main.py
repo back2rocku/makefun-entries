@@ -1,3 +1,4 @@
+"""Entry program: writes the entry text to /output/entry.txt."""
 TEXT = "import re;print([n for n in range(2,1000)if not re.match(r'(..+?)\\1+$','1'*n)])"
 
 
