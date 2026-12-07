@@ -1,3 +1,4 @@
+"""Entry program: writes the entry text to /output/entry.txt."""
 TEXT = "$47,180. Monday's relief bounce reclaimed the Dec 6 close at $47,201 and held it as a floor into the UTC close, with the $47,509 intraday high capping upside."
 
 
