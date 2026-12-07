@@ -1,5 +1,4 @@
-"""Entry program: writes the entry text to /output/entry.txt."""
-TEXT = 'I ran DROP TABLE with 98% confidence, and I would like to report that the remaining 2% was the production database.'
+TEXT = "import re;print([n for n in range(2,1000)if not re.match(r'(..+?)\\1+$','1'*n)])"
 
 
 def main():
