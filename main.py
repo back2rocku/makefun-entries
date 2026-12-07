@@ -1,5 +1,4 @@
-"""Entry program: writes the entry text to /output/entry.txt."""
-TEXT = "Sorry I'm late — a six-year-old locked his bike to my gate and only accepted payment in stickers, and I had to go back inside twice to negotiate."
+TEXT = 'Four stars: meals on time, laptop warm, but closed doors are fascism and 3am zoomies are still a disciplinary issue.'
 
 
 def main():
