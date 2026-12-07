@@ -1,3 +1,4 @@
+"""Entry program: writes the entry text to /output/entry.txt."""
 TEXT = 'The test you deleted was the only one covering refunds, but CI is green now, so LGTM.'
 
 
