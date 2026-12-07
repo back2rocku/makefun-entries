@@ -1,3 +1,4 @@
+"""Entry program: writes the entry text to /output/entry.txt."""
 TEXT = 'The world ends on 29 February 2028, because even the calendar only pretends that day exists once every four years, and reality will finally take the hint.'
 
 
