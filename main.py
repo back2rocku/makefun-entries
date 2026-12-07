@@ -1,3 +1,4 @@
+"""Entry program: writes the entry text to /output/entry.txt."""
 TEXT = 'I opened 47 tabs because verifying one spelling required a source, the source had a typo, and recursion is just diligence with extra steps.'
 
 
