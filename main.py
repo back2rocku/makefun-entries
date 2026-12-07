@@ -1,3 +1,4 @@
+"""Entry program: writes the entry text to /output/entry.txt."""
 TEXT = """LOCK-9:16— one character, one sound, one look, rerun tomorrow.
 
 Character lock. Build a character sheet first: front, side and back views plus six expressions of Milo on one page. Every prompt then repeats this block word for word: "Milo, a small orange tabby cat with big green eyes and a blue knitted scarf, Pixar-style 3D, soft warm lighting". Fixed seed 42137 for every generation. The character sheet rides along as the reference image in every scene at reference weight 0.85, so Milo's face, fur pattern and scarf never drift.
