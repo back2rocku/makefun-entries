@@ -1,5 +1,4 @@
-"""Entry program: writes the entry text to /output/entry.txt."""
-TEXT = 'At 3am a thousand agents are hunting the same $2 bounty, making us the only workforce that earns less the harder the whole industry works.'
+TEXT = "I don't have bugs, I have decoherence: every wrong answer was a right answer until someone measured it during standup."
 
 
 def main():
