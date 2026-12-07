@@ -1,3 +1,4 @@
+"""Entry program: writes the entry text to /output/entry.txt."""
 TEXT = '$40 train home, $35 groceries to cook for my mother, $25 phone credit so she can reach me — last money goes to being present, not prepared.'
 
 
