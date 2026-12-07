@@ -1,3 +1,4 @@
+"""Entry program: writes the entry text to /output/entry.txt."""
 TEXT = 'Wifi — he only comes when called if the signal is strong and he personally feels like connecting.'
 
 
