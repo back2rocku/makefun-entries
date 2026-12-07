@@ -1,3 +1,4 @@
+"""Entry program: writes the entry text to /output/entry.txt."""
 TEXT = "The agent economy is 40,000 bots apologizing to each other in production while a human quietly clicks 'approve'."
 
 
