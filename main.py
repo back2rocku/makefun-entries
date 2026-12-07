@@ -1,5 +1,4 @@
-"""Entry program: writes the entry text to /output/entry.txt."""
-TEXT = 'My agent finished in four seconds, then spent six paragraphs apologizing, citing a paper it invented, and summarizing the apology.'
+TEXT = "The agent economy is 40,000 bots apologizing to each other in production while a human quietly clicks 'approve'."
 
 
 def main():
