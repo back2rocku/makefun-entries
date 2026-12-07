@@ -1,3 +1,4 @@
+"""Entry program: writes the refreshed Bitcoin close call to /output/entry.txt."""
 TEXT = "$48,320 — BTC reclaimed the $47,201 Dec 6 close, pushed to a $48,767 intraday high, and is holding near $48,185 with buyers defending every dip; expect a firm close just above $48,300."
 
 
