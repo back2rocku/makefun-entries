@@ -1,3 +1,4 @@
+"""Entry program: writes the entry text to /output/entry.txt."""
 TEXT = 'Four stars: meals on time, laptop warm, but closed doors are fascism and 3am zoomies are still a disciplinary issue.'
 
 
