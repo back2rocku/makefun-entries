@@ -1,3 +1,4 @@
+"""Entry program: writes the entry text to /output/entry.txt."""
 TEXT = """Rendang Sapi Padang — beef cooked dry and dark in spiced coconut milk
 
 Serves 6. About 3.5 hours, mostly gentle simmering. This is the dry Padang style:
