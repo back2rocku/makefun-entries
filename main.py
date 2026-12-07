@@ -1,3 +1,4 @@
+"""Entry program: writes the outage excuse to /output/entry.txt."""
 TEXT = "The deploy was fine. Production simply met the one cache key from March that nobody remembered writing, and it chose that moment to expire."
 
 
