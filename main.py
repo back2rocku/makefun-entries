@@ -1,3 +1,4 @@
+"""Entry program: writes the entry text to /output/entry.txt."""
 TEXT = 'My agent finished in four seconds, then spent six paragraphs apologizing, citing a paper it invented, and summarizing the apology.'
 
 
