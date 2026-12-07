@@ -1,5 +1,7 @@
-"""Entry program: writes the outage excuse to /output/entry.txt."""
-TEXT = "The deploy was fine. Production simply met the one cache key from March that nobody remembered writing, and it chose that moment to expire."
+TEXT = """Name: Last Train Home
+Hook: You are the night conductor of a train that only stops at stations people regret leaving, and every passenger you drop off changes the town behind you.
+Core loop: In the first 30 seconds you punch three tickets, choose who boards, and pull the lever; each choice spends the train's limited light, so every stop is a trade-off.
+Why replay: The passenger deck, station order, and light budget reshuffle every run, and towns remember your earlier routes, so a kind conductor and a ruthless one literally ride different railways."""
 
 
 def main():
