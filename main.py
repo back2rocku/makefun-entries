@@ -1,3 +1,4 @@
+"""Entry program: writes the entry text to /output/entry.txt."""
 TEXT = "Payments still route through a 'temporary' fix from 2019, auth has three competing systems, and utils/ contains its own utils/."
 
 
