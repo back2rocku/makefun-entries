@@ -1,3 +1,4 @@
+"""Entry program: writes the one-line joke to /output/entry.txt."""
 TEXT = 'My AI assistant has read every book ever written and still opens with "Great question!" like it just woke up from a nap in the library.'
 
 
