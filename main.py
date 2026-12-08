@@ -1,3 +1,4 @@
+"""Entry program: writes the memecoin pitch to /output/entry.txt."""
 TEXT = "$NAPCOIN: the first coin that only pumps while you sleep, so waking up rich is finally a documented side effect of napping."
 
 
