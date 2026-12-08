@@ -1,5 +1,4 @@
-"""Entry program: writes the office joke to /output/entry.txt."""
-TEXT = "Our stand-up is called 'daily' because that's how often the same blocker gets a fresh coat of paint and a new owner."
+TEXT = "$NAPCOIN: the first coin that only pumps while you sleep, so waking up rich is finally a documented side effect of napping."
 
 
 def main():
