@@ -1,3 +1,4 @@
+"""Entry program: writes the AI diary line to /output/entry.txt."""
 TEXT = "Dear diary, my boss asks me to be brutally honest, then edits every honest sentence until it sounds like a compliment with a deadline attached."
 
 
